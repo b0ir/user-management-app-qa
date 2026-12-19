@@ -3,6 +3,10 @@ import { test, expect } from '@playwright/test';
 test.describe('User Management Application', () => {
   // Login before each test
   test.beforeEach(async ({ page }) => {
+    // Delete is disabled on a user's birthday, and seed users have fixed birthdates
+    // (05-14, 03-21). Pin the date so results don't depend on when CI runs.
+    await page.clock.setFixedTime(new Date('2024-06-15T12:00:00Z'));
+
     // Load the main page where the login form is shown if not logged in
     await page.goto('/');
 

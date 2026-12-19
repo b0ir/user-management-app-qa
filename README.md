@@ -29,7 +29,7 @@ Login with any username and password `1234`.
 
 ## Getting Started
 
-**Requirements:** Node.js 18+ and npm 9+
+**Requirements:** Node.js 20.19+ and npm 9+
 
 ```bash
 git clone https://github.com/b0ir/user-management-app-qa.git
